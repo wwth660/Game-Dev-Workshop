@@ -67,7 +67,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 1c1a018d068897b4ca1e7694b24a8a42, type: 2}
+  - {fileID: 2100000, guid: d0c82785408fbb347a65f775666e4bca, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -122,6 +122,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1023525707436645843}
   - component: {fileID: 2365538988302733954}
+  - component: {fileID: 3141592653589793238}
   m_Layer: 0
   m_Name: Car
   m_TagString: Untagged
@@ -149,6 +150,20 @@ Transform:
   - {fileID: 6005896240062727261}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &3141592653589793238
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8277573305732671393}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6a331383e93d9134c9cec9a958beed74, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  moveSpeed: 10
+  turnSpeed: 100
 --- !u!54 &2365538988302733954
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -174,8 +189,8 @@ Rigidbody:
   m_UseGravity: 1
   m_IsKinematic: 0
   m_Interpolate: 0
-  m_Constraints: 0
-  m_CollisionDetection: 0
+  m_Constraints: 84
+  m_CollisionDetection: 3
 --- !u!1001 &280342879193720573
 PrefabInstance:
   m_ObjectHideFlags: 0
