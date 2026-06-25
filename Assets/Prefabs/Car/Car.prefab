@@ -123,6 +123,7 @@ GameObject:
   - component: {fileID: 1023525707436645843}
   - component: {fileID: 2365538988302733954}
   - component: {fileID: 3141592653589793238}
+  - component: {fileID: 2718281828459045235}
   m_Layer: 0
   m_Name: Car
   m_TagString: Untagged
@@ -164,6 +165,20 @@ MonoBehaviour:
   m_EditorClassIdentifier:
   moveSpeed: 10
   turnSpeed: 100
+--- !u!114 &2718281828459045235
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8277573305732671393}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4a9b2d3c5e6f7081b2c3d4e5f6071829, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  horseMaterial: {fileID: 2100000, guid: 34f5a44a12f3d534a9f96ec075453c7c, type: 2}
+  forwardOffset: 2.6
 --- !u!54 &2365538988302733954
 Rigidbody:
   m_ObjectHideFlags: 0
